@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "category": "desk_objects",
+    "prompt_en": "A crimson mug sits slightly to the left of a silver laptop on the desk, while a black smartphone lies diagonally in front of the laptop, and a pair of glasses rests just behind the mug, closer to the edge of the table.",
+    "prompt_zh": "深红色马克杯略微位于桌上银色笔记本电脑左侧，黑色智能手机斜放在笔记本前方，一副眼镜搁在马克杯后面，更靠近桌边。"
+  },
+  {
+    "id": 2,
+    "category": "outdoor_objects",
+    "prompt_en": "A yellow umbrella leans against the right side of a wooden bench, while a blue backpack is placed directly under the bench, slightly nearer to the left leg than the right.",
+    "prompt_zh": "黄色雨伞靠在木凳右侧，蓝色背包直接放在凳子下方，略微靠近左腿而非右腿。"
+  },
+  {
+    "id": 3,
+    "category": "windowsill_scene",
+    "prompt_en": "A green plant in a white pot stands on the windowsill, directly above a small radio that rests on a narrow shelf, with a framed photo hanging to the right of the plant but slightly higher on the wall.",
+    "prompt_zh": "白色花盆里的绿色植物立在窗台上，正下方窄架上有一台小收音机，带框照片挂在植物右侧但在墙上位置稍高。"
+  },
+  {
+    "id": 4,
+    "category": "outdoor_parking",
+    "prompt_en": "A red bicycle is parked parallel to a brick wall, with its front wheel pointing toward the right, while a metal trash can stands a short distance in front of the rear wheel, closer to the viewer.",
+    "prompt_zh": "红色自行车平行停靠在砖墙旁，前轮朝向右侧，金属垃圾桶站在后轮前方一小段距离，更靠近观察者。"
+  },
+  {
+    "id": 5,
+    "category": "indoor_pet",
+    "prompt_en": "A black cat lies stretched out in the center of a beige rug, with its head facing a fireplace in the background, while a toy mouse sits just to the cat's right paw and slightly ahead of its nose.",
+    "prompt_zh": "黑猫伸展躺在米色地毯中央，头部朝向背景中的壁炉，玩具老鼠就在猫右爪旁且略微靠前鼻子位置。"
+  },
+  {
+    "id": 6,
+    "category": "table_arrangement",
+    "prompt_en": "A stack of three books is placed at the far left edge of a table, with a steaming cup of tea on the right side of the stack and a pencil lying horizontally in front of the bottom book.",
+    "prompt_zh": "三本书堆叠在桌子最左边缘，书堆右侧有一杯冒热气的茶，铅笔横放在最底层书前方。"
+  },
+  {
+    "id": 7,
+    "category": "living_room",
+    "prompt_en": "A blue armchair faces a television mounted on the wall, with a small round table positioned between them, slightly to the right of the center line connecting the chair and the TV.",
+    "prompt_zh": "蓝色扶手椅面向墙上安装的电视，小圆桌位于两者之间，略微偏向连接椅子和电视中心线的右侧。"
+  },
+  {
+    "id": 8,
+    "category": "driveway_scene",
+    "prompt_en": "A white car is parked in a driveway with its front facing the house, while a bicycle leans against the left side of the car, near the rear door, and a trash bin stands further back near the garage door.",
+    "prompt_zh": "白色汽车停在车道上车头朝向房屋，自行车靠在汽车左侧后门附近，垃圾桶在更后方靠近车库门处。"
+  },
+  {
+    "id": 9,
+    "category": "sofa_area",
+    "prompt_en": "A tall floor lamp stands just behind a gray sofa, slightly off-center to the left, while a small side table is placed to the right of the sofa, closer to the viewer than both the lamp and the sofa.",
+    "prompt_zh": "高大落地灯立在灰色沙发后方，略微偏左不在中心，小边桌放在沙发右侧，比灯和沙发都更靠近观察者。"
+  },
+  {
+    "id": 10,
+    "category": "kitchen_counter",
+    "prompt_en": "A wooden cutting board lies flat in the middle of a kitchen counter, with a knife placed diagonally across its bottom-right corner and a tomato positioned just above the knife's tip.",
+    "prompt_zh": "木制切菜板平放在厨房台面中间，刀斜放在其右下角，番茄位于刀尖正上方。"
+  },
+  {
+    "id": 11,
+    "category": "chess_game",
+    "prompt_en": "A chessboard sits on a square table, with a white queen placed near the center, a black knight two squares to the queen's left, and a fallen rook lying in front of both pieces near the board's lower edge.",
+    "prompt_zh": "棋盘放在方桌上，白皇后置于中心附近，黑马在皇后左侧两格，倒下的车躺在两枚棋子前方靠近棋盘下边缘。"
+  },
+  {
+    "id": 12,
+    "category": "hotel_room",
+    "prompt_en": "A red suitcase stands upright to the left of a hotel room door, with its handle facing outward, while a pair of shoes is neatly placed just in front of the suitcase, toes pointing toward the door.",
+    "prompt_zh": "红色行李箱直立在酒店房门左侧，把手朝外，一双鞋整齐放在行李箱正前方，鞋尖指向门。"
+  },
+  {
+    "id": 13,
+    "category": "dresser_setup",
+    "prompt_en": "A large mirror hangs on the wall above a wooden dresser, with a lamp on the right side of the dresser base and a jewelry box slightly to the left of the lamp but still below the mirror's lower edge.",
+    "prompt_zh": "大镜子挂在木梳妆台上方墙上，台面右侧有灯，首饰盒略在灯左侧但仍在镜子下边缘以下。"
+  },
+  {
+    "id": 14,
+    "category": "desk_workspace",
+    "prompt_en": "A blue notebook lies open on a desk, with a pen resting across its top edge, while a smartphone is placed to the right of the notebook, slightly farther away from the viewer than the notebook's spine.",
+    "prompt_zh": "蓝色笔记本摊开放在桌上，笔横搁在其顶部边缘，智能手机放在笔记本右侧，比笔记本书脊稍远离观察者。"
+  },
+  {
+    "id": 15,
+    "category": "windowsill_items",
+    "prompt_en": "A potted cactus sits at the far right corner of a windowsill, with a small white candle to its left and a glass of water slightly in front of both, closer to the viewer.",
+    "prompt_zh": "盆栽仙人掌坐在窗台最右角，左侧有小白蜡烛，水杯略在两者前方，更靠近观察者。"
+  },
+  {
+    "id": 16,
+    "category": "computer_setup",
+    "prompt_en": "A pair of headphones hangs from the left edge of a computer monitor, while a small speaker stands directly behind the monitor, centered relative to its width but higher than the headphones.",
+    "prompt_zh": "耳机挂在电脑显示器左边缘，小音箱直接立在显示器后方，相对其宽度居中但比耳机位置高。"
+  },
+  {
+    "id": 17,
+    "category": "dining_table",
+    "prompt_en": "A white plate is positioned at the center of a dining table, with a fork to its left, a knife to its right, and a folded napkin slightly above the plate, closer to the top edge.",
+    "prompt_zh": "白色盘子位于餐桌中心，左侧是叉，右侧是刀，折叠餐巾略在盘子上方，更靠近顶部边缘。"
+  },
+  {
+    "id": 18,
+    "category": "wall_decoration",
+    "prompt_en": "A framed painting hangs slightly above eye level on the wall, with a tall plant placed on the floor directly below its left half and a small stool underneath its right half.",
+    "prompt_zh": "带框画作挂在墙上略高于视线水平，高大植物放在地板上正对其左半部分下方，小凳子在其右半部分下方。"
+  },
+  {
+    "id": 19,
+    "category": "outdoor_field",
+    "prompt_en": "A red ball lies near the bottom-left corner of a grassy field, with a yellow cone positioned a short distance to its right and slightly farther back, forming a diagonal line toward the center.",
+    "prompt_zh": "红球躺在草地左下角附近，黄色锥桶位于其右侧一小段距离且略微靠后，形成朝向中心的对角线。"
+  },
+  {
+    "id": 20,
+    "category": "coffee_table",
+    "prompt_en": "A laptop is open on a coffee table, facing the viewer, with a TV remote placed directly in front of the trackpad and a notebook partially tucked underneath the laptop's right side.",
+    "prompt_zh": "笔记本电脑在茶几上打开面向观察者，电视遥控器直接放在触控板前方，笔记本部分塞在电脑右侧下方。"
+  },
+  {
+    "id": 21,
+    "category": "bar_counter",
+    "prompt_en": "A glass of orange juice sits near the center of a wooden bar counter, with a bowl of nuts just to its left and slightly in front, while a coaster lies behind the glass, nearer to the bartender's side.",
+    "prompt_zh": "橙汁玻璃杯坐在木制吧台中心附近，坚果碗就在其左侧略微靠前，杯垫躺在杯子后面，更靠近调酒师一侧。"
+  },
+  {
+    "id": 22,
+    "category": "sidewalk_scene",
+    "prompt_en": "A small dog stands to the right of a child on a sidewalk, with its head slightly ahead of the child's feet, while a scooter lies on the ground behind both of them, diagonally angled toward the street.",
+    "prompt_zh": "小狗站在人行道上孩子右侧，头部略微超前孩子脚部，滑板车躺在他们俩后面地上，斜向街道方向。"
+  },
+  {
+    "id": 23,
+    "category": "monitor_setup",
+    "prompt_en": "A gray keyboard sits directly in front of a monitor, with a mouse to the right of the keyboard and a sticky note attached to the bottom-left corner of the monitor's frame.",
+    "prompt_zh": "灰色键盘直接放在显示器前方，鼠标在键盘右侧，便利贴贴在显示器框架左下角。"
+  },
+  {
+    "id": 24,
+    "category": "desk_chair",
+    "prompt_en": "A backpack rests on the floor to the left of a desk chair, close to the chair's back legs, while a water bottle stands upright just in front of the chair's right wheel.",
+    "prompt_zh": "背包搁在办公椅左侧地板上，靠近椅子后腿，水瓶直立在椅子右轮正前方。"
+  },
+  {
+    "id": 25,
+    "category": "desk_back",
+    "prompt_en": "A coffee mug is placed near the back of a desk, almost touching the wall, with a pair of earbuds coiled to the right of the mug and a pencil lying horizontally across the front edge of the desk.",
+    "prompt_zh": "咖啡杯放在桌子后方靠近墙壁，耳塞线圈在杯子右侧，铅笔横放在桌子前边缘。"
+  },
+  {
+    "id": 26,
+    "category": "bed_items",
+    "prompt_en": "A tablet lies flat on a bed, slightly left of center, with its top edge aligned toward the headboard, while a blanket is folded near the bottom-right corner of the bed.",
+    "prompt_zh": "平板电脑平放在床上略微偏左中心，顶部边缘对齐床头板方向，毯子折叠在床右下角附近。"
+  },
+  {
+    "id": 27,
+    "category": "doorway",
+    "prompt_en": "A clock hangs high on the wall above a doorway, centered horizontally, while a coat rack stands to the right of the door, slightly closer to the viewer than the doorframe.",
+    "prompt_zh": "时钟高挂在门道上方墙上，水平居中，衣帽架立在门右侧，略微比门框更靠近观察者。"
+  },
+  {
+    "id": 28,
+    "category": "plate_setting",
+    "prompt_en": "A green apple is placed in the middle of a white plate, with a silver spoon lying to the right of the plate, slightly angled inward, and a small crumb resting near the plate's bottom edge.",
+    "prompt_zh": "青苹果放在白盘子中间，银勺躺在盘子右侧略微向内倾斜，小碎屑停在盘子底部边缘附近。"
+  },
+  {
+    "id": 29,
+    "category": "car_interior",
+    "prompt_en": "A pair of sunglasses rests on the dashboard of a car, close to the windshield, while a parking ticket is tucked under the left side of the wiper outside, partially overlapping the glass in front of the driver.",
+    "prompt_zh": "太阳镜搁在汽车仪表板上靠近挡风玻璃，停车票塞在外面雨刷器左侧下方，部分重叠在司机前方玻璃上。"
+  },
+  {
+    "id": 30,
+    "category": "fence_scene",
+    "prompt_en": "A skateboard leans vertically against a fence, with its wheels touching the ground and its top edge leaning slightly to the right, while a backpack is placed on the ground to its left, closer to the viewer.",
+    "prompt_zh": "滑板垂直靠在栅栏上，轮子触地顶部略微向右倾斜，背包放在其左侧地上，更靠近观察者。"
+  },
+  {
+    "id": 31,
+    "category": "laptop_notepad",
+    "prompt_en": "A notepad sits just left of a laptop on a table, with its top edge aligned slightly below the laptop's keyboard, and a pen extends from the lower-right corner of the notepad toward the viewer.",
+    "prompt_zh": "记事本坐在桌上笔记本电脑左侧，顶部边缘对齐略低于电脑键盘，笔从记事本右下角延伸向观察者。"
+  },
+  {
+    "id": 32,
+    "category": "tv_stand",
+    "prompt_en": "A plant in a ceramic pot stands on the floor to the left of a TV stand, almost flush with the wall, while a game console lies on a shelf directly under the TV, centered horizontally.",
+    "prompt_zh": "陶瓷盆里的植物立在电视柜左侧地板上，几乎贴墙，游戏机躺在电视正下方架子上，水平居中。"
+  },
+  {
+    "id": 33,
+    "category": "round_table",
+    "prompt_en": "A red candle stands in the center of a round dining table, with three plates arranged around it; one plate lies directly in front of the viewer, one to the left and slightly farther back, and one to the right and slightly closer to the candle.",
+    "prompt_zh": "红蜡烛立在圆形餐桌中心，三个盘子环绕排列；一个盘子直接在观察者正前方，一个在左侧略微靠后，一个在右侧略微靠近蜡烛。"
+  },
+  {
+    "id": 34,
+    "category": "entrance_shoes",
+    "prompt_en": "A pair of sneakers is left near the entrance door, with the left shoe closer to the door and slightly ahead of the right shoe, both pointing inward toward the room.",
+    "prompt_zh": "一双运动鞋留在入口门附近，左鞋更靠近门且略微超前右鞋，两只都朝向房间内侧。"
+  },
+  {
+    "id": 35,
+    "category": "camera_setup",
+    "prompt_en": "A camera tripod is set up in front of a window, with its legs spread wide; a chair stands behind the tripod, centered between the two rear legs, and a soft light source shines from the left side.",
+    "prompt_zh": "相机三脚架在窗户前架设，腿部大幅张开；椅子立在三脚架后方，位于两条后腿中间，柔光源从左侧照射。"
+  },
+  {
+    "id": 36,
+    "category": "corner_cleaning",
+    "prompt_en": "A broom leans against the corner where two walls meet, with its bristles touching the floor and handle angled slightly toward the left wall, while a dustpan lies flat near the baseboard to the right.",
+    "prompt_zh": "扫帚靠在两面墙相交的角落，刷毛触地手柄略微向左墙倾斜，簸箕平躺在右侧踢脚板附近。"
+  },
+  {
+    "id": 37,
+    "category": "kitchen_island",
+    "prompt_en": "A bowl of fruit is placed at the upper-right area of a kitchen island, with bananas draped over the bowl's left edge and apples clustered toward the bowl's right side.",
+    "prompt_zh": "水果碗放在厨房岛台右上区域，香蕉搭在碗左边缘，苹果聚集在碗右侧。"
+  },
+  {
+    "id": 38,
+    "category": "bedside_table",
+    "prompt_en": "A small lamp stands on the right half of a bedside table, near the wall, while a book lies flat on the left half, its spine facing the viewer and its top edge pointing toward the pillow.",
+    "prompt_zh": "小台灯立在床头柜右半部分靠墙处，书平放在左半部分，书脊朝向观察者顶部边缘指向枕头。"
+  },
+  {
+    "id": 39,
+    "category": "bathroom_rack",
+    "prompt_en": "A folded towel hangs over the center of a bathroom rack, with a smaller washcloth draped over the left side and an empty space on the right side of the bar.",
+    "prompt_zh": "折叠毛巾挂在浴室挂架中央，小面巾搭在左侧，挂杆右侧是空位。"
+  },
+  {
+    "id": 40,
+    "category": "windowsill_pair",
+    "prompt_en": "A glass bottle stands to the left of a ceramic vase on a windowsill, with the bottle slightly closer to the viewer and the vase closer to the glass pane.",
+    "prompt_zh": "玻璃瓶立在窗台上陶瓷花瓶左侧，瓶子略微更靠近观察者，花瓶更靠近玻璃窗。"
+  },
+  {
+    "id": 41,
+    "category": "paper_stack",
+    "prompt_en": "A stack of papers lies in the middle of a desk, with one sheet slightly displaced so its corner protrudes toward the lower-right, and a stapler rests near the top-left edge of the stack.",
+    "prompt_zh": "一叠纸放在桌子中间，一张纸略微移位使其角落朝右下方突出，订书机搁在纸堆左上边缘附近。"
+  },
+  {
+    "id": 42,
+    "category": "whiteboard",
+    "prompt_en": "A whiteboard marker tray runs along the bottom edge of a board, with two markers clustered at the left end and an eraser centered beneath the board.",
+    "prompt_zh": "白板笔槽沿着板底部边缘延伸，两支笔聚集在左端，橡皮擦位于板下方中心。"
+  },
+  {
+    "id": 43,
+    "category": "music_room",
+    "prompt_en": "A guitar rests on a stand near the right side of a room, angled slightly toward the center, while a microphone stand is set up directly in front of the guitar but closer to the viewer.",
+    "prompt_zh": "吉他搁在房间右侧附近的支架上略微向中心倾斜，麦克风架直接架在吉他前方但更靠近观察者。"
+  },
+  {
+    "id": 44,
+    "category": "desk_under",
+    "prompt_en": "A trash bin is placed under the left side of a desk, partially hidden by the chair legs, while a power strip lies on the floor to the right of the desk, with cables running behind its back edge.",
+    "prompt_zh": "垃圾桶放在桌子左侧下方，部分被椅腿遮挡，电源插排躺在桌子右侧地板上，电缆线从其后边缘延伸。"
+  },
+  {
+    "id": 45,
+    "category": "wall_shelf",
+    "prompt_en": "A painting hangs higher on the wall than the top of a bookshelf beneath it, with the left edge of the painting aligned above the center of the shelf.",
+    "prompt_zh": "画作挂在墙上比其下方书架顶部更高，画作左边缘对齐在书架中心上方。"
+  },
+  {
+    "id": 46,
+    "category": "breakfast_setup",
+    "prompt_en": "A cereal box stands upright at the back of a kitchen counter, with a bowl set directly in front of it and a spoon resting to the right of the bowl's rim.",
+    "prompt_zh": "麦片盒直立在厨房台面后方，碗直接放在其前方，勺子搁在碗边右侧。"
+  },
+  {
+    "id": 47,
+    "category": "coffee_table_items",
+    "prompt_en": "A remote control lies near the front edge of a coffee table, centered left-to-right, while a magazine is placed behind it, slightly shifted toward the table's right side.",
+    "prompt_zh": "遥控器躺在茶几前边缘附近，左右居中，杂志放在其后方，略微偏向桌子右侧。"
+  },
+  {
+    "id": 48,
+    "category": "laundry_area",
+    "prompt_en": "A laundry basket sits on the floor to the right of a washing machine, aligned with its front edge, while a bottle of detergent stands on top of the machine near its left corner.",
+    "prompt_zh": "洗衣篮坐在洗衣机右侧地板上，与其前边缘对齐，洗涤剂瓶立在机器顶部靠近左角处。"
+  },
+  {
+    "id": 49,
+    "category": "hanging_plant",
+    "prompt_en": "A plant hangs from the ceiling, slightly to the left of a window's top frame, with its leaves cascading down in front of the upper-left corner of the glass.",
+    "prompt_zh": "植物从天花板悬挂，略微偏向窗户顶部框架左侧，叶子垂落在玻璃左上角前方。"
+  },
+  {
+    "id": 50,
+    "category": "play_mat",
+    "prompt_en": "A toy car is parked at the bottom-right corner of a play mat, facing diagonally toward the upper-left, while a wooden block tower stands near the mat's top edge, slightly off-center to the right.",
+    "prompt_zh": "玩具车停在游戏垫右下角，斜向左上方，木积木塔立在垫子顶部边缘附近，略微偏右不在中心。"
+  },
+  {
+    "id": 51,
+    "category": "fireplace_mantel",
+    "prompt_en": "A large clock is mounted centrally above a fireplace, with two candleholders symmetrically placed on the mantel, one to the left and one to the right, each slightly below the clock's lower edge.",
+    "prompt_zh": "大时钟中央安装在壁炉上方，两个烛台对称放在壁炉架上，一个在左一个在右，各自略低于时钟下边缘。"
+  },
+  {
+    "id": 52,
+    "category": "dining_rug",
+    "prompt_en": "A rug lies centered under a dining table, extending equally on all sides, while one chair is pulled out further toward the viewer than the others.",
+    "prompt_zh": "地毯铺在餐桌下方居中，各边延伸相等，一把椅子比其他椅子更向观察者方向拉出。"
+  },
+  {
+    "id": 53,
+    "category": "file_cabinet",
+    "prompt_en": "A file cabinet stands to the left of a window, close to the corner of the room, while a printer sits on top of the cabinet, shifted toward its front-right edge.",
+    "prompt_zh": "文件柜立在窗户左侧，靠近房间角落，打印机坐在柜子顶部，移向其右前边缘。"
+  },
+  {
+    "id": 54,
+    "category": "corner_chair",
+    "prompt_en": "A chair is placed at an angle in the corner of a room, with its back facing diagonally toward the left wall and its front legs closer to the viewer than its back legs.",
+    "prompt_zh": "椅子以角度放在房间角落，背部斜向左墙，前腿比后腿更靠近观察者。"
+  },
+  {
+    "id": 55,
+    "category": "shelf_display",
+    "prompt_en": "A picture frame stands on a shelf near its right end, leaning backward against the wall, while a small figurine sits slightly to the left of the frame and more forward on the shelf.",
+    "prompt_zh": "相框立在架子右端附近向后靠墙，小雕像坐在相框略微左侧且在架子上更靠前位置。"
+  },
+  {
+    "id": 56,
+    "category": "monitor_speakers",
+    "prompt_en": "A monitor is centered on a desk, with speakers on both sides; the left speaker is closer to the edge of the desk, while the right speaker is nearer to the monitor.",
+    "prompt_zh": "显示器在桌上居中，两侧有音箱；左音箱更靠近桌子边缘，右音箱更靠近显示器。"
+  },
+  {
+    "id": 57,
+    "category": "table_corner",
+    "prompt_en": "A notebook is placed near the back-left corner of a table, with a pen lying diagonally across its bottom-right corner and the table's edge visible just below.",
+    "prompt_zh": "笔记本放在桌子后左角附近，笔斜放在其右下角，桌子边缘正好在下方可见。"
+  },
+  {
+    "id": 58,
+    "category": "keyboard_mug",
+    "prompt_en": "A mug sits on a coaster to the left of a keyboard, slightly behind the keyboard's front edge, with a drop of coffee on the table in front of the coaster.",
+    "prompt_zh": "马克杯坐在键盘左侧的杯垫上，略微在键盘前边缘后方，杯垫前方桌上有一滴咖啡。"
+  },
+  {
+    "id": 59,
+    "category": "restaurant_table",
+    "prompt_en": "A basket of bread is located near the center of a restaurant table, with butter dishes on either side, one closer to the front edge and one nearer to the back.",
+    "prompt_zh": "面包篮位于餐厅桌子中心附近，两侧有黄油碟，一个更靠近前边缘，一个更靠近后方。"
+  },
+  {
+    "id": 60,
+    "category": "floor_cushions",
+    "prompt_en": "A floor cushion lies directly in front of a low coffee table, aligned with its center, while another cushion is placed to the right, closer to the table's front-right corner.",
+    "prompt_zh": "地板坐垫直接放在低茶几前方，与其中心对齐，另一个坐垫放在右侧，更靠近桌子右前角。"
+  },
+  {
+    "id": 61,
+    "category": "bookshelf_item",
+    "prompt_en": "A small potted cactus is set near the left edge of a bookshelf's middle shelf, with two novels stacked horizontally immediately to its right and aligned with its front edge.",
+    "prompt_zh": "小盆栽仙人掌放在书架中层左边缘附近，两本小说紧挨着横向堆叠在其右侧，与其前边缘对齐。"
+  },
+  {
+    "id": 62,
+    "category": "wall_calendar",
+    "prompt_en": "A paper calendar hangs on the wall above a desk, slightly offset to the right, while a corkboard occupies the left side of the same wall.",
+    "prompt_zh": "纸质日历挂在桌子上方墙上，略微偏右，软木板占据同一墙面左侧。"
+  },
+  {
+    "id": 63,
+    "category": "toaster_area",
+    "prompt_en": "A toaster sits near the right side of a kitchen counter, just below an overhead cabinet, while a cutting board leans against the backsplash directly to the left of the toaster.",
+    "prompt_zh": "烤面包机坐在厨房台面右侧附近，正好在吊柜下方，切菜板直接靠在烤面包机左侧的挡水板上。"
+  },
+  {
+    "id": 64,
+    "category": "gym_floor",
+    "prompt_en": "A basketball lies on the gym floor near the three-point line, slightly to the right of the hoop's center, while a cone is placed behind it closer to the free-throw line.",
+    "prompt_zh": "篮球躺在体育馆地板上三分线附近，略微偏右篮筐中心，锥桶放在其后方更靠近罚球线。"
+  },
+  {
+    "id": 65,
+    "category": "bed_foot",
+    "prompt_en": "A suitcase lies flat on the floor at the foot of a bed, with its handle pointing toward the viewer and its right edge slightly under the bed frame.",
+    "prompt_zh": "行李箱平放在床脚地板上，把手指向观察者，右边缘略微在床架下方。"
+  },
+  {
+    "id": 66,
+    "category": "round_dining",
+    "prompt_en": "A lamp hangs from the ceiling above the exact center of a round table, while four chairs are spaced evenly around the table, one facing each cardinal direction.",
+    "prompt_zh": "灯从天花板悬挂在圆桌正中心上方，四把椅子均匀围绕桌子间隔，各朝向一个基本方位。"
+  },
+  {
+    "id": 67,
+    "category": "medical_cart",
+    "prompt_en": "A clipboard rests on a metal cart's top shelf, near its front-left corner, while medical supplies occupy the back half of the shelf, closer to the wall.",
+    "prompt_zh": "剪贴板搁在金属推车顶层架子上，靠近其左前角，医疗用品占据架子后半部分，更靠近墙壁。"
+  },
+  {
+    "id": 68,
+    "category": "pet_bowls",
+    "prompt_en": "A dog bowl is placed just to the right of a kitchen door, near the wall, while a water bowl stands directly to its left, slightly farther from the doorframe.",
+    "prompt_zh": "狗碗正好放在厨房门右侧靠墙处，水碗直接立在其左侧，略微远离门框。"
+  },
+  {
+    "id": 69,
+    "category": "sink_mirror",
+    "prompt_en": "A mirror is mounted on the wall directly above a sink, with a soap dispenser to the right side of the sink and a toothbrush holder to the left.",
+    "prompt_zh": "镜子直接安装在水槽上方墙上，皂液器在水槽右侧，牙刷架在左侧。"
+  },
+  {
+    "id": 70,
+    "category": "balcony_pots",
+    "prompt_en": "A plant pot stands on the balcony floor close to the railing, near its center, while two smaller pots flank it on either side, slightly closer to the glass door.",
+    "prompt_zh": "植物盆立在阳台地板上靠近栏杆中心处，两个小盆在其两侧夹住它，略微更靠近玻璃门。"
+  },
+  {
+    "id": 71,
+    "category": "sofa_throw",
+    "prompt_en": "A white pillow lies at the left side of a sofa, pressed against the armrest, while a gray throw blanket is draped over the right armrest, partially hanging toward the floor.",
+    "prompt_zh": "白色枕头躺在沙发左侧紧贴扶手，灰色毛毯搭在右扶手上，部分悬挂向地板。"
+  },
+  {
+    "id": 72,
+    "category": "shoe_rack",
+    "prompt_en": "A pair of boots stands to the right of a shoe rack, with their toes pointing outward into the hallway, and a single slipper lies in front of the rack near its center.",
+    "prompt_zh": "一双靴子立在鞋架右侧，鞋尖朝外指向走廊，一只拖鞋躺在鞋架前方靠近中心处。"
+  },
+  {
+    "id": 73,
+    "category": "desk_folders",
+    "prompt_en": "A stack of folders sits at the back-left corner of a desk, while a cup of pens stands closer to the center, slightly ahead and to the right of the stack.",
+    "prompt_zh": "一叠文件夹坐在桌子后左角，笔筒立在更靠近中心处，略微在文件夹堆前方和右侧。"
+  },
+  {
+    "id": 74,
+    "category": "island_calendar",
+    "prompt_en": "A calendar sits open on a kitchen island, oriented with its spine toward the back, while a bowl of fruit is centered behind it near the wall.",
+    "prompt_zh": "日历摊开放在厨房岛台上，书脊朝向后方，水果碗在其后方居中靠近墙壁。"
+  },
+  {
+    "id": 75,
+    "category": "sports_locker",
+    "prompt_en": "A tennis racket leans against the left side of a sports locker, with its handle on the floor, while a pair of shoes lies directly in front of the locker's open door.",
+    "prompt_zh": "网球拍靠在运动柜左侧，手柄在地板上，一双鞋直接躺在柜子敞开门前方。"
+  },
+  {
+    "id": 76,
+    "category": "wall_tv",
+    "prompt_en": "A wall-mounted TV is positioned slightly above eye level, centered horizontally on the wall, while a soundbar sits on a console directly below.",
+    "prompt_zh": "壁挂电视位于略高于视线水平，在墙上水平居中，音响条坐在正下方控制台上。"
+  },
+  {
+    "id": 77,
+    "category": "bed_book",
+    "prompt_en": "A book is lying face-down on a bed near its right edge, with the spine pointing toward the headboard and the open pages facing the viewer.",
+    "prompt_zh": "书脸朝下躺在床上靠近右边缘，书脊指向床头板，打开的书页朝向观察者。"
+  },
+  {
+    "id": 78,
+    "category": "desk_cable",
+    "prompt_en": "A mug is placed near the top-right corner of a rectangular desk, while a charging cable runs from the front-left corner diagonally toward the center.",
+    "prompt_zh": "马克杯放在矩形桌子右上角附近，充电线从左前角斜向中心延伸。"
+  },
+  {
+    "id": 79,
+    "category": "doorway_decor",
+    "prompt_en": "A wall clock is hung above a doorway, shifted slightly to the left side of the frame, while a picture is hung at eye level to the right of the door.",
+    "prompt_zh": "墙钟挂在门道上方，略微偏向框架左侧，画作挂在门右侧视线水平。"
+  },
+  {
+    "id": 80,
+    "category": "kitchen_stools",
+    "prompt_en": "A stool stands directly in front of a kitchen counter, centered with the sink, while another stool is placed slightly to the right and closer to the edge of the frame.",
+    "prompt_zh": "凳子直接立在厨房台面前方与水槽居中，另一把凳子放在略微右侧且更靠近画面边缘。"
+  },
+  {
+    "id": 81,
+    "category": "desk_sketch",
+    "prompt_en": "A keyboard rests at the front edge of a desk, with a sketchbook lying behind it in the center, and a pencil case off to the left, partially touching the desk's side.",
+    "prompt_zh": "键盘搁在桌子前边缘，素描本躺在其后方中心，铅笔盒在左侧，部分触及桌子侧面。"
+  },
+  {
+    "id": 82,
+    "category": "under_bed",
+    "prompt_en": "A storage box is tucked under the right half of a bed, with its front edge protruding slightly from beneath the bed frame.",
+    "prompt_zh": "储物箱塞在床右半部分下方，前边缘从床架下方略微突出。"
+  },
+  {
+    "id": 83,
+    "category": "yoga_mat",
+    "prompt_en": "A water bottle stands beside a yoga mat's top-left corner, while a rolled-up towel lies near the mat's bottom-right corner.",
+    "prompt_zh": "水瓶立在瑜伽垫左上角旁边，卷起的毛巾躺在垫子右下角附近。"
+  },
+  {
+    "id": 84,
+    "category": "hanging_pot",
+    "prompt_en": "A plant in a hanging pot is suspended slightly to the right of a window's midpoint, while the curtain is drawn back on the left side, revealing more glass.",
+    "prompt_zh": "悬挂盆里的植物悬挂在窗户中点略微右侧，窗帘在左侧拉开，露出更多玻璃。"
+  },
+  {
+    "id": 85,
+    "category": "stove_pans",
+    "prompt_en": "A pan sits on the front-right burner of a stove, with its handle extending diagonally toward the lower-left, and a pot occupies the back-left burner.",
+    "prompt_zh": "平底锅坐在炉子右前燃烧器上，手柄斜向左下方延伸，汤锅占据左后燃烧器。"
+  },
+  {
+    "id": 86,
+    "category": "synthesizer",
+    "prompt_en": "A keyboard synthesizer is positioned against the wall, with a stool directly in front of it, centered with the keys, while a sheet music stand stands to the left.",
+    "prompt_zh": "键盘合成器靠墙放置，凳子直接在其前方与琴键居中，乐谱架立在左侧。"
+  },
+  {
+    "id": 87,
+    "category": "play_area",
+    "prompt_en": "A basket of toys lies at the bottom-left of a play area, while a dollhouse stands at the back-right corner, and a toy train track loops between them.",
+    "prompt_zh": "玩具篮躺在游戏区左下方，玩具屋立在右后角，玩具火车轨道在它们之间环绕。"
+  },
+  {
+    "id": 88,
+    "category": "towel_bar",
+    "prompt_en": "A hand towel hangs from a bar at the right side of a sink, while a larger bath towel is folded on a shelf directly beneath the bar.",
+    "prompt_zh": "擦手巾挂在水槽右侧挂杆上，较大浴巾折叠在挂杆正下方架子上。"
+  },
+  {
+    "id": 89,
+    "category": "sofa_corner",
+    "prompt_en": "A plant is placed on a side table to the right of a sofa, closer to the wall, while a floor lamp stands between the table and the room's corner.",
+    "prompt_zh": "植物放在沙发右侧边桌上，更靠近墙壁，落地灯立在桌子和房间角落之间。"
+  },
+  {
+    "id": 90,
+    "category": "bottle_crate",
+    "prompt_en": "A crate of bottles sits on the floor against the wall, to the left of a refrigerator, while a single bottle stands beside the crate nearer to the viewer.",
+    "prompt_zh": "瓶子箱坐在地板上靠墙，在冰箱左侧，单个瓶子立在箱子旁边更靠近观察者。"
+  },
+  {
+    "id": 91,
+    "category": "glasses_book",
+    "prompt_en": "A pair of reading glasses is laid on top of a closed book near the middle of a coffee table, with their temples extending outward toward the front edge.",
+    "prompt_zh": "阅读眼镜放在茶几中间附近一本合上的书顶部，镜腿向外延伸朝向前边缘。"
+  },
+  {
+    "id": 92,
+    "category": "bed_wall",
+    "prompt_en": "A painting is centered on the wall above a bed, with two smaller frames hung symmetrically to its left and right, at the same height.",
+    "prompt_zh": "画作在床上方墙上居中，两个较小框架对称挂在其左右两侧，高度相同。"
+  },
+  {
+    "id": 93,
+    "category": "mouse_pad",
+    "prompt_en": "A mouse pad lies directly under a mouse to the right of a keyboard, with its front edge slightly closer to the viewer than the keyboard's front edge.",
+    "prompt_zh": "鼠标垫直接铺在键盘右侧鼠标下方，其前边缘比键盘前边缘略微更靠近观察者。"
+  },
+  {
+    "id": 94,
+    "category": "hallway_table",
+    "prompt_en": "A lamp is placed at the far end of a hallway table, nearest the wall, while a bowl of keys is set at the near end closer to the viewer.",
+    "prompt_zh": "灯放在走廊桌最远端最靠近墙壁处，钥匙碗放在近端更靠近观察者。"
+  },
+  {
+    "id": 95,
+    "category": "bathroom_rug",
+    "prompt_en": "A small rug lies in front of a bathroom sink, centered horizontally, with its bottom edge slightly closer to the door than to the sink.",
+    "prompt_zh": "小地毯躺在浴室水槽前方，水平居中，其底部边缘略微更靠近门而非水槽。"
+  },
+  {
+    "id": 96,
+    "category": "dining_chair",
+    "prompt_en": "A chair is pushed slightly away from a dining table, shifted toward the right side, with its backrest not aligned with the table's center.",
+    "prompt_zh": "椅子略微从餐桌推开，偏向右侧，椅背未与桌子中心对齐。"
+  },
+  {
+    "id": 97,
+    "category": "dvd_shelf",
+    "prompt_en": "A stack of DVDs is arranged vertically on a shelf, with a game console placed to the right of the stack and slightly forward on the same shelf.",
+    "prompt_zh": "DVD堆垂直排列在架子上，游戏机放在堆右侧且在同一架子上略微靠前。"
+  },
+  {
+    "id": 98,
+    "category": "mantelpiece",
+    "prompt_en": "A vase stands on a mantelpiece closer to its right edge, while a framed photo lies flat on the mantel slightly left of center.",
+    "prompt_zh": "花瓶立在壁炉架上更靠近右边缘，带框照片平放在壁炉架上略微偏左中心。"
+  },
+  {
+    "id": 99,
+    "category": "tv_cushions",
+    "prompt_en": "A cushion is placed on the floor in front of a low TV stand, centered, while a second cushion lies to the left of the first, closer to the camera.",
+    "prompt_zh": "坐垫放在低电视柜前方地板上居中，第二个坐垫躺在第一个左侧，更靠近摄像机。"
+  },
+  {
+    "id": 100,
+    "category": "airport_luggage",
+    "prompt_en": "A suitcase stands upright near the center of an airport floor, with a backpack leaning against its left side and a small travel pillow resting on top of its extended handle.",
+    "prompt_zh": "行李箱直立在机场地板中心附近，背包靠在其左侧，小旅行枕头搁在伸出的手柄顶部。"
+  }
+]
